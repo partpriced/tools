@@ -156,4 +156,6 @@ window.TlbxI18n && window.TlbxI18n.add('uk', {
   'seo.landing.creativepro.description': 'Безкоштовні браузерні аналоги Photoshop для фото, Illustrator для векторів і монтажу відео. Не продукти Adobe; без облікового запису й встановлення.',
   'seo.landing.compare.title': 'Усі застосунки PartPriced Tools і порівняння з іншими | PartPriced',
   'seo.landing.compare.description': 'Усі застосунки PartPriced Tools в одній таблиці з посиланнями на порівняння з Photopea, Acrobat, QuickBooks, їхніми функціями й типами файлів.',
+  'seo.landing.translate.title': 'Приватний перекладач у браузері: текст і субтитри | Translator',
+  'seo.landing.translate.description': 'Перекладайте текст і субтитри SRT чи VTT на своєму пристрої: перекладачем браузера або моделлю ШІ. Тайминги й терміни зберігаються, нічого не завантажується.',
 });

@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('nl', {
   'seo.page.how-it-works.title': 'Hoe PartPriced Tools werkt: lokale bestanden, opslag en netwerk | PartPriced',
   'seo.page.how-it-works.crumb': 'Hoe het werkt',
   'seo.page.how-it-works.description': 'Hoe de Worksuite-apps werken: bestanden blijven op je apparaat, welke browser-API’s ze gebruiken, elk netwerkverzoek en hoe je het zelf controleert.',
+  'seo.app.translate.title': 'Translator: privévertaler voor tekst en ondertitels | PartPriced',
+  'seo.app.translate.description': 'Vertaal tekst, Markdown en SRT- of VTT-ondertitels in je browser, met behouden tijden en een glossarium voor je termen. Er wordt niets geüpload.',
 });

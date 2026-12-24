@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('ru', {
   'seo.page.how-it-works.title': 'Как работает PartPriced Tools: локальные файлы, хранение и сеть | PartPriced',
   'seo.page.how-it-works.crumb': 'Как это работает',
   'seo.page.how-it-works.description': 'Как работают приложения PartPriced Tools: файлы остаются на вашем устройстве, какие API браузера они используют, все сетевые запросы и как проверить это самому.',
+  'seo.app.translate.title': 'Translator: приватный переводчик текста и субтитров | PartPriced',
+  'seo.app.translate.description': 'Переводите текст, Markdown и субтитры SRT или VTT в браузере с сохранением таймингов и глоссарием для ваших терминов. Ничего не загружается.',
 });

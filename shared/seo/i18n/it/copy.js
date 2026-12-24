@@ -188,4 +188,6 @@ window.TlbxI18n && window.TlbxI18n.add('it', {
   'seo.page.how-it-works.title': 'Come funziona PartPriced Tools: file locali, spazio e rete | PartPriced',
   'seo.page.how-it-works.crumb': 'Come funziona',
   'seo.page.how-it-works.description': 'Come funzionano le app PartPriced Tools: i file restano sul tuo dispositivo, quali API del browser usano, ogni richiesta di rete e come verificarlo da solo.',
+  'seo.app.translate.title': 'Translator: traduttore privato di testi e sottotitoli | PartPriced',
+  'seo.app.translate.description': 'Traduci testo, Markdown e sottotitoli SRT o VTT nel browser, con i tempi mantenuti e un glossario per i tuoi termini. Non si carica nulla.',
 });
