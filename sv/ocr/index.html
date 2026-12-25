@@ -69,6 +69,7 @@
             <button id="prev" type="button" aria-label="Föregående sida" data-i18n-attr="aria-label:ocr.app.prev_aria" data-i18n="ocr.app.prev">‹ Föregående</button>
             <select id="pages" aria-label="Sida" data-i18n-attr="aria-label:ocr.app.page"></select>
             <button id="next" type="button" aria-label="Nästa sida" data-i18n-attr="aria-label:ocr.app.next_aria" data-i18n="ocr.app.next">Nästa ›</button>
+            <button id="removePage" type="button" data-i18n="ocr.app.remove_page">Ta bort den här sidan</button>
             <label class="ocr-check"><input id="boxes" type="checkbox" checked><span data-i18n="ocr.app.boxes"> Visa rutor</span></label>
           </div>
           <figure class="ocr-figure">
@@ -149,6 +150,7 @@
 <link rel="stylesheet" href="../shared/menubar/menubar.css">
 <script src="../shared/menubar/menubar.js"></script>
 <script>TlbxMenuBar.mount({ app: 'OCR', menus: { File: () => ['#read', '#dlTxt', '#dlMd', '#dlDocx', '#dlPdf'], Edit: () => ['#copy', '#clear'], Help: ['#ocrAi'] } });</script>
+  <script src="../shared/guard.js" defer></script>
   <script src="../shell/shell.js"></script>
 <i id="tlbx-built" hidden></i>
 </body>

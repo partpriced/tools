@@ -92,8 +92,15 @@
           <button type="button" class="btn" id="jImportSie" title="Hämta konton, ingående balanser och verifikationer från ett annat programs SIE-export" data-i18n-attr="title:ledger.page.sie_tip" data-i18n="ledger.page.sie">Importera SIE…</button>
           <button type="button" class="btn" id="jExport" data-i18n="ledger.page.export_journal">Exportera grundbok (CSV)</button>
         </div>
+        <div class="toolbar">
+          <input id="jSearch" class="grow" type="search" placeholder="Sök i text, källa eller konto" aria-label="Sök i text, källa eller konto" autocomplete="off" spellcheck="false" data-i18n-attr="placeholder:ledger.page.j_search;aria-label:ledger.page.j_search">
+          <label><span data-i18n="ledger.page.period">Period</span> <select id="jPeriod"><option value="" selected data-i18n="ledger.page.all_dates">Alla datum</option><option value="month" data-i18n="ledger.page.month">Den här månaden</option><option value="quarter" data-i18n="ledger.page.quarter">Det här kvartalet</option><option value="year" data-i18n="ledger.page.year">Det här året</option><option value="last-year" data-i18n="ledger.page.last_year">Förra året</option></select></label>
+        </div>
+        <p class="note" id="jProgress" role="status" aria-live="polite" hidden></p>
         <div id="jRows" class="entries"></div>
+        <button type="button" class="btn" id="jMore" hidden></button>
         <p class="empty" id="jEmpty" hidden data-i18n="ledger.page.j_empty">Inga verifikationer än. Bokför en i panelen Ny verifikation.</p>
+        <p class="empty" id="jNone" hidden data-i18n="ledger.page.j_none">Ingen verifikation matchar sökningen och perioden.</p>
       </section>
 
       <section class="view" id="view-gl" role="tabpanel" aria-labelledby="tab-gl" hidden>
@@ -180,7 +187,7 @@
 
       <section class="view" id="view-bank" role="tabpanel" aria-labelledby="tab-bank" hidden>
         <div class="toolbar">
-          <label><span data-i18n="ledger.page.account">Konto</span> <select id="bkAccount"><option value="1010">1010 Bank</option><option value="1000">1000 Cash</option></select></label> <!-- i18n-ignore -->
+          <label><span data-i18n="ledger.page.account">Konto</span> <select id="bkAccount"></select></label>
           <button type="button" class="btn primary" id="bkImport" data-i18n="ledger.page.import_stmt">Importera ett kontoutdrag…</button>
           <button type="button" class="btn" id="bkMatch" data-i18n="ledger.page.match">Matcha igen</button>
           <label class="check"><input id="bkShowAll" type="checkbox"> <span data-i18n="ledger.page.show_all">Visa matchade och undanlagda</span></label>

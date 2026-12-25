@@ -48,6 +48,8 @@
   <link rel="stylesheet" href="css/sidebar.css" data-src="tables/css/sidebar.css">
   <link rel="stylesheet" href="css/objects.css" data-src="tables/css/objects.css">
   <link rel="stylesheet" href="../shared/doctabs/doctabs.css" data-src="shared/doctabs/doctabs.css">
+  <link rel="stylesheet" href="../shared/color/picker.css" data-src="shared/color/picker.css">
+  <link rel="stylesheet" href="../shared/frame/frame.css" data-src="shared/frame/frame.css">
   <script src="../shared/guard.js" defer data-offline="strip"></script>
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="stylesheet" href="../shared/tlbx365/look.css">
@@ -67,6 +69,8 @@
         <button type="button" class="tb" id="btnRedo" aria-label="Gör om" title="Gör om" data-i18n-attr="aria-label:ui.redo;title:ui.redo" disabled>↷</button>
         <button type="button" class="tb" id="btnBold" aria-label="Fet" title="Fet (Ctrl+B)" data-i18n-attr="aria-label:tables.app.bold;title:tables.app.bold_tip" aria-pressed="false"><b data-i18n="tables.app.bold_short">F</b></button>
         <button type="button" class="tb" id="btnItalic" aria-label="Kursiv" title="Kursiv (Ctrl+I)" data-i18n-attr="aria-label:tables.app.italic;title:tables.app.italic_tip" aria-pressed="false"><i data-i18n="tables.app.italic_short">K</i></button>
+        <button type="button" class="tb tb-ink" id="btnTextColor" aria-label="Textfärg" title="Textfärg" data-i18n-attr="aria-label:tables.color.text;title:tables.color.text"><span aria-hidden="true">A</span></button>
+        <button type="button" class="tb tb-fill" id="btnFillColor" aria-label="Fyllnadsfärg" title="Fyllnadsfärg" data-i18n-attr="aria-label:tables.color.fill;title:tables.color.fill"><span aria-hidden="true">◧</span></button>
         <label class="nf-wrap"><span class="sr" data-i18n="tables.app.number_format">Talformat</span><select id="nf" class="nf" title="Talformat" data-i18n-attr="title:tables.app.number_format"></select></label>
       </div>
       <span class="tb-flex"></span>
@@ -126,17 +130,23 @@
         <input id="editor" class="editor" type="text" spellcheck="false" autocomplete="off" aria-label="Cellredigerare" data-i18n-attr="aria-label:tables.app.cell_editor">
       </div>
     </main>
+    <aside class="t-panel" id="tPanel" aria-label="Markering" data-i18n-attr="aria-label:tables.panel.title"></aside>
     </div>
 
     <div class="bottombar">
       <div class="tabs" id="tabs" role="tablist" aria-label="Blad" data-i18n-attr="aria-label:tables.side.sheets"></div>
       <span class="status" id="status" aria-live="polite"></span>
+      <span class="sr-live" id="cellLive" aria-live="polite"></span>
       <span class="save-state" id="saveState"></span>
     </div>
     <div class="drop-strip" id="dropZone"></div>
   </div>
 
   <script src="../shared/tlbxui.js" data-src="shared/tlbxui.js"></script>
+  <script src="../shared/frame/panel.js" data-src="shared/frame/panel.js"></script>
+  <script src="../shared/ui/resize-panel.js" data-src="shared/ui/resize-panel.js"></script>
+  <script src="../shared/color/model.js" data-src="shared/color/model.js"></script>
+  <script src="../shared/color/picker.js" data-src="shared/color/picker.js"></script>
   <script src="../shared/ctxmenu.js" data-src="shared/ctxmenu.js"></script>
   <script src="../shared/apps.js" data-src="shared/apps.js"></script>
   <script src="../shared/config/schema.js" data-src="shared/config/schema.js"></script>

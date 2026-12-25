@@ -22,6 +22,7 @@
   <url><loc>https://tools.partpriced.com/sv/resize/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/upscale/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/watermark/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/compress/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/contacts/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/inventory/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/orders/</loc><lastmod>2026-10-20</lastmod></url>
@@ -38,15 +39,25 @@
   <url><loc>https://tools.partpriced.com/sv/hex/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/eml/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/checksum/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/unzip/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/diff/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/text/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/nodes/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/serials/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/transcribe/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/speak/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/translate/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/recorder/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/shrink/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/audio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/stems/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/signature/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/qr/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/wheel/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/colors/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/fontcreator/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/trace/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/diagram/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/workflows/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/convert/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/calculator/</loc><lastmod>2026-10-20</lastmod></url>
@@ -61,6 +72,7 @@
   <url><loc>https://tools.partpriced.com/sv/drive/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/code/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/sorter/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/collage/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/gallery/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/3d/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/music/</loc><lastmod>2026-10-20</lastmod></url>
@@ -231,6 +243,7 @@
   <url><loc>https://tools.partpriced.com/sv/apps/resize/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/upscale/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/watermark/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/compress/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/contacts/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/inventory/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/orders/</loc><lastmod>2026-10-20</lastmod></url>
@@ -247,15 +260,25 @@
   <url><loc>https://tools.partpriced.com/sv/apps/hex/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/eml/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/checksum/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/unzip/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/diff/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/text/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/nodes/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/serials/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/transcribe/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/speak/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/translate/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/recorder/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/shrink/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/audio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/stems/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/signature/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/qr/</loc><lastmod>2026-10-20</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/wheel/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/colors/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/fontcreator/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/trace/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/diagram/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/workflows/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/convert/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/calculator/</loc><lastmod>2026-10-20</lastmod></url>
@@ -270,6 +293,7 @@
   <url><loc>https://tools.partpriced.com/sv/apps/drive/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/code/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/sorter/</loc><lastmod>2026-10-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/apps/collage/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/gallery/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/3d/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/apps/music/</loc><lastmod>2026-10-20</lastmod></url>
@@ -467,6 +491,9 @@
   <url><loc>https://tools.partpriced.com/sv/recorder/record-screen-with-audio/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/recorder/loom-alternative/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/recorder/webcam-recorder/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/shrink/compress-video-for-discord/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/shrink/compress-video-for-email/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/shrink/compress-video-to-8mb/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/colors/contrast-checker/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/colors/color-picker-from-image/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/colors/color-palette-generator/</loc><lastmod>2026-10-25</lastmod></url>
@@ -475,7 +502,29 @@
   <url><loc>https://tools.partpriced.com/sv/fontcreator/handwriting-font/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/fontcreator/fontforge-alternative/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/fontcreator/ttf-to-woff2/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/trace/png-to-svg/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/trace/logo-to-vector/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/diagram/flowchart-maker/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/diagram/mermaid-editor/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/diagram/flowchart-to-png/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/code/open-filemaker-file/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/compress/compress-png/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/compress/compress-jpeg/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/compress/tinypng-alternative/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/wheel/random-name-picker/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/wheel/team-generator/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/wheel/flip-a-coin/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/wheel/dice-roller/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/wheel/random-number-generator/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/unzip/open-rar-file/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/unzip/open-7z-file/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/unzip/make-zip-file/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/translate/translate-subtitles/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/translate/translate-text-offline/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/translate/translate-markdown/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/collage/photo-collage-maker/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/collage/instagram-collage/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tools.partpriced.com/sv/collage/print-photo-collage/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/all-tools/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/imageeditor/getting-started/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://tools.partpriced.com/sv/imageeditor/layers/</loc><lastmod>2026-10-24</lastmod></url>
