@@ -162,4 +162,6 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.landing.creativepro.description': 'Free browser alternatives to Photoshop-style photo editing, Illustrator-style vector drawing and video editing. Not Adobe products; no account or install.',
   'seo.landing.compare.title': 'All PartPriced Tools apps and how each compares to other tools | PartPriced',
   'seo.landing.compare.description': 'Every PartPriced Tools app in one table, with a link to its side-by-side comparison with tools like Photopea, Acrobat and QuickBooks, its features and file types.',
+  'seo.landing.calendar-maker.title': 'Free printable calendar maker with public holidays | PartPriced',
+  'seo.landing.calendar-maker.description': 'Design month, year, week and wall planner calendars with your photos or artwork and your holidays, then download a print-ready PDF. No watermark.',
 });

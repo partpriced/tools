@@ -194,4 +194,6 @@ window.TlbxI18n && window.TlbxI18n.add('en', {
   'seo.page.how-it-works.title': 'How PartPriced Tools works: local files, storage and network | PartPriced',
   'seo.page.how-it-works.crumb': 'How it works',
   'seo.page.how-it-works.description': 'How the PartPriced Tools apps work: files stay on your device, which browser APIs they use, every network request, and how to check it yourself.',
+  'seo.app.calendar-maker.title': 'Printable calendar maker: printable calendars with holidays, free | PartPriced',
+  'seo.app.calendar-maker.description': 'Make a printable calendar with photos or drawn flowers, holidays for 250 countries and territories, and faith calendars. Free, nothing uploaded.',
 });
